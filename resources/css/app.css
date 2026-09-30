@@ -86,6 +86,10 @@
     textarea {
         @apply font-sans;
     }
+
+    [x-cloak] {
+        display: none !important;
+    }
 }
 
 /* ===== CUSTOM COMPONENTS - Shopify Light Style ===== */
