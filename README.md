@@ -125,31 +125,4 @@ Project ini memiliki *design system* berbasis Blade Components yang reusable:
 
 ---
 
-## 🚀 Instalasi
 
-```bash
-# 1. Clone repository
-git clone https://github.com/<!-- GANTI: username -->/<!-- GANTI: repo-name -->.git
-cd <!-- GANTI: repo-name -->
-
-# 2. Install dependency PHP
-composer install
-
-# 3. Salin file environment
-cp .env.example .env
-
-# 4. Generate application key
-php artisan key:generate
-
-# 5. Konfigurasi database di .env, lalu migrasi + seeder
-php artisan migrate --seed
-
-# 6. Buat symlink storage (untuk gambar produk/galeri/referensi/testimoni)
-php artisan storage:link
-
-# 7. Install dependency frontend & build
-npm install
-npm run dev   # atau: npm run build untuk production
-
-# 8. Jalankan server
-php artisan serve
